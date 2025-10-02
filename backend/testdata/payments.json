@@ -1,0 +1,5 @@
+[
+  {"id":"test_001","amount":1000,"currency":"USD","scheduled_date":"2025-09-25","recipient":"Test User"},
+  {"id":"test_002","amount":2000,"currency":"USD","scheduled_date":"2025-10-15","recipient":"Test Corp"},
+  {"id":"test_003","amount":3000,"currency":"USD","scheduled_date":"2025-10-30","recipient":"Another User"}
+]
